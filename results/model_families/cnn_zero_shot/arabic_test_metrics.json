@@ -1,0 +1,14 @@
+{
+  "test_accuracy": 0.5409181636726547,
+  "test_macro_f1": 0.5172048973157608,
+  "test_weighted_f1": 0.5172048973157608,
+  "method": "family_cnn_zero_shot",
+  "family": "cnn",
+  "regime": "zero_shot",
+  "experiment_seed": 42,
+  "best_epoch": 3,
+  "best_english_validation_accuracy": 0.6670682730923695,
+  "trainable_parameters": 2362371,
+  "runtime_seconds": 324.0,
+  "peak_gpu_memory_gb": 1.3107271194458008
+}

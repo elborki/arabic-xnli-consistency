@@ -1,0 +1,18 @@
+{
+  "method": "cross_lingual_consistency_distillation",
+  "objective": "CE(source_label, English) + lambda * KL(stopgrad(English) || Arabic)",
+  "consistency_weight": 1.0,
+  "distillation_temperature": 1.0,
+  "samples_per_class": 35232,
+  "seed": 42,
+  "max_length": 128,
+  "effective_batch_size": 16,
+  "learning_rate": 5e-06,
+  "epochs": 1,
+  "model_selection": "English validation accuracy only",
+  "final_evaluation": "Arabic test once after selection",
+  "python": "3.11.9",
+  "torch": "2.14.0+cu126",
+  "cuda": "12.6",
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+}

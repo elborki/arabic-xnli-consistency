@@ -1,0 +1,11 @@
+{
+  "wrapper": "train_mbert_zero_shot.py",
+  "wrapper_sha256": "294f8d7feaafbe0453a5ac98ed44084e9e0fc9d40cfb3e0884027667c567486a",
+  "wrapped_script": "train_xlmr_zero_shot.py",
+  "wrapped_script_sha256": "9a6011dcef99b47fa6dd6889dad107049df0a502660204c8c370db152c306d3a",
+  "model_name": "google-bert/bert-base-multilingual-cased",
+  "method": "strict_zero_shot_mbert",
+  "seed": 100,
+  "recipe": "identical to the strict zero-shot XLM-R baseline except the model",
+  "launched_utc": "2026-11-21T16:38:37.803258+00:00"
+}

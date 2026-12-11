@@ -1,0 +1,14 @@
+{
+  "test_accuracy": 0.5550898203592814,
+  "test_macro_f1": 0.5402266477320549,
+  "test_weighted_f1": 0.5402266477320549,
+  "method": "family_cnn_translate_train",
+  "family": "cnn",
+  "regime": "translate_train",
+  "experiment_seed": 42,
+  "best_epoch": 2,
+  "best_english_validation_accuracy": 0.5983935742971888,
+  "trainable_parameters": 2362371,
+  "runtime_seconds": 338.4,
+  "peak_gpu_memory_gb": 1.3159189224243164
+}

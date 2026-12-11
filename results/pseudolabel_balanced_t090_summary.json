@@ -1,0 +1,46 @@
+{
+  "method": "calibrated confidence threshold plus equal top-k per predicted class",
+  "input_dataset": "data\\processed\\xnli_ar_pseudo_scored",
+  "output_dataset": "data\\processed\\xnli_ar_pseudo_balanced_t090",
+  "confidence_threshold": 0.9,
+  "seed": 42,
+  "arabic_gold_labels_used": false,
+  "input_samples": 390702,
+  "eligible_samples_before_balancing": 127896,
+  "eligible_counts_before_balancing": {
+    "entailment": 35232,
+    "neutral": 40991,
+    "contradiction": 51673
+  },
+  "samples_per_class": 35232,
+  "selected_samples": 105696,
+  "selected_percent_of_full_pool": 27.052843343520124,
+  "final_class_counts": {
+    "entailment": 35232,
+    "neutral": 35232,
+    "contradiction": 35232
+  },
+  "mean_confidence": 0.9594476853364522,
+  "minimum_confidence": 0.9000006318092346,
+  "mean_margin": 0.9306877556260051,
+  "class_statistics": {
+    "entailment": {
+      "samples": 35232,
+      "mean_confidence": 0.942785367352734,
+      "minimum_confidence": 0.9000006318092346,
+      "mean_margin": 0.9021030890938913
+    },
+    "neutral": {
+      "samples": 35232,
+      "mean_confidence": 0.9570572582935469,
+      "minimum_confidence": 0.9168903827667236,
+      "mean_margin": 0.926935878361522
+    },
+    "contradiction": {
+      "samples": 35232,
+      "mean_confidence": 0.9785004303630757,
+      "minimum_confidence": 0.9520687460899353,
+      "mean_margin": 0.9630242994226021
+    }
+  }
+}

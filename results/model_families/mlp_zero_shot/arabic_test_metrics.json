@@ -1,0 +1,14 @@
+{
+  "test_accuracy": 0.5319361277445109,
+  "test_macro_f1": 0.5145576950932891,
+  "test_weighted_f1": 0.5145576950932891,
+  "method": "family_mlp_zero_shot",
+  "family": "mlp",
+  "regime": "zero_shot",
+  "experiment_seed": 42,
+  "best_epoch": 9,
+  "best_english_validation_accuracy": 0.6369477911646586,
+  "trainable_parameters": 1837571,
+  "runtime_seconds": 424.8,
+  "peak_gpu_memory_gb": 1.7179126739501953
+}

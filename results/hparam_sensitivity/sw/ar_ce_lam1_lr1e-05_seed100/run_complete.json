@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "method": "matched_arm_ar_ce_lam1_lr1e-05",
+  "seed": 100,
+  "data_selection_seed": 42,
+  "run_manifest_sha256": "f51b081c26d081a8db0956f854dabd25f7df63005675f25b854ba8f124898824",
+  "artifacts_sha256": {
+    "experiment_config.json": "1d8f33f13f18a06c3d1425c95b977a6e0cd17f76eaf481a7fe2d50500176fc70",
+    "arabic_test_metrics.json": "edb73327768c9a2d62c06378e70d5a441f19bbbc5c6077187e97570e1f3f1376",
+    "arabic_test_predictions.csv": "f9619322a276774387efe0cee1ad2c9e8e98aba711595819d23eb11abb62d69c"
+  },
+  "model_artifacts_sha256": {
+    "config.json": "d5f170f8abc39a9dea3fbea72d5f3e7002dd9f3f5f309ef18cc4fd619f2b97f4",
+    "model.safetensors": "cf88babc209bc2a6e80b6a77f752b440d428cdc38cd9424cbbbc68c86aab778e",
+    "tokenizer.json": "acbd420e2269cdc1ef45332d3d5c418be4aef6b8cb5a0b7ccae0893485307153",
+    "tokenizer_config.json": "591b4932d8c5bb816cb1cc2206f859d726455962a798255cf2231c0baf9815b2",
+    "training_args.bin": "417c31b2fb8331735e93ae50a7f9ba23d8b2298f679a64d11a625550fcf3fb00"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "test_loss": 0.7338132262229919,
+  "test_accuracy": 0.6848303393213573,
+  "test_macro_f1": 0.6832120822710991,
+  "test_weighted_f1": 0.6832120822710991,
+  "test_runtime": 3.7447,
+  "test_samples_per_second": 1337.888,
+  "test_steps_per_second": 83.852,
+  "method": "matched_arm_bi_ce",
+  "arm": "bi_ce",
+  "arm_tag": "bi_ce",
+  "experiment_seed": 100,
+  "data_selection_seed": 42,
+  "selected_source_indices_sha256": "556b052fd963de261e8919a5af6f00fe9f346abfadb23d9271bce2056182cf27",
+  "peak_gpu_memory_gb": 5.597394943237305,
+  "best_checkpoint": "C:\\Users\\elbor\\Documents\\ICS590_XNLI_Arabic\\models\\multilingual\\sw\\xlmr_parallel_arm_bi_ce_seed100\\checkpoint-4000",
+  "best_english_validation_accuracy": 0.8353413654618473,
+  "smoke_test": false
+}

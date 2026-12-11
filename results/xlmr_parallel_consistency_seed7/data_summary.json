@@ -1,0 +1,10 @@
+{
+  "parallel_train": 105696,
+  "parallel_class_counts": {
+    "entailment": 35232,
+    "neutral": 35232,
+    "contradiction": 35232
+  },
+  "english_validation": 2490,
+  "arabic_test": 5010
+}

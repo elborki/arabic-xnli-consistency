@@ -1,0 +1,37 @@
+{
+  "experiment": "ablation_1_calibrated_balanced_pseudolabel_ce",
+  "starting_model": "models\\xlmr_zero_shot_baseline\\best_model",
+  "pseudo_data": "data\\processed\\xnli_ar_pseudo_balanced_t090",
+  "pseudo_confidence_threshold": 0.9,
+  "pseudo_class_balancing": "equal top-k per predicted class",
+  "loss": "standard cross-entropy on hard pseudo-labels",
+  "rdrop_used": false,
+  "arabic_gold_labels_used_for_training_or_selection": false,
+  "model_selection": "English XNLI validation accuracy",
+  "seed": 42,
+  "max_length": 128,
+  "train_batch_size": 8,
+  "eval_batch_size": 16,
+  "gradient_accumulation_steps": 2,
+  "effective_batch_size": 16,
+  "num_epochs": 1,
+  "learning_rate": 5e-06,
+  "weight_decay": 0.01,
+  "warmup_steps": 396,
+  "eval_save_steps": 1000,
+  "precision": "bf16",
+  "gradient_checkpointing": true,
+  "dataset_sizes": {
+    "pseudo_train": 105696,
+    "english_validation": 2490,
+    "arabic_test": 5010
+  },
+  "versions": {
+    "python": "3.11.9",
+    "pytorch": "2.14.0+cu126",
+    "transformers": "5.16.1",
+    "datasets": "5.0.1",
+    "scikit_learn": "1.9.0",
+    "cuda_runtime": "12.6"
+  }
+}

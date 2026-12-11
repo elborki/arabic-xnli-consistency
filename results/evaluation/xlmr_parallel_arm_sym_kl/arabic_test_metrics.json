@@ -1,0 +1,154 @@
+{
+  "method": "arm:sym_kl",
+  "seed": 42,
+  "split": "arabic_test",
+  "model_dir": "models\\xlmr_parallel_arm_sym_kl\\best_model",
+  "model_weights_sha256": "5f03e0745ad3876ceaefeb685278360ccff746132a87c5937bad7e4f2bceadf7",
+  "split_content_sha256": "47f2a4788f364a19faff415614ea3eb6a2f82c2448a8d855044133a504e495ac",
+  "rows": 5010,
+  "evaluated_utc": "2026-10-18T05:03:05.897042+00:00",
+  "eval_batch_size": 16,
+  "max_length": 128,
+  "bf16": true,
+  "collator_pad_to_multiple_of": 8,
+  "tf32_matmul": false,
+  "runtime": {
+    "python": "3.11.9",
+    "torch": "2.14.0+cu126",
+    "transformers": "5.16.1"
+  },
+  "accuracy": 0.7502994011976047,
+  "macro_f1": 0.7504895149604737,
+  "weighted_f1": 0.7504895149604737,
+  "nll": 0.616479609548126,
+  "brier": 0.349997111823117,
+  "ece_15": 0.04268756496148009,
+  "mean_confidence": 0.7187382787337911,
+  "per_class_recall": {
+    "entailment": 0.6904191616766467,
+    "neutral": 0.7796407185628742,
+    "contradiction": 0.7808383233532934
+  },
+  "reliability_bins": [
+    {
+      "lower": 0.0,
+      "upper": 0.06666666666666667,
+      "count": 0,
+      "accuracy": null,
+      "confidence": null
+    },
+    {
+      "lower": 0.06666666666666667,
+      "upper": 0.13333333333333333,
+      "count": 0,
+      "accuracy": null,
+      "confidence": null
+    },
+    {
+      "lower": 0.13333333333333333,
+      "upper": 0.2,
+      "count": 0,
+      "accuracy": null,
+      "confidence": null
+    },
+    {
+      "lower": 0.2,
+      "upper": 0.26666666666666666,
+      "count": 0,
+      "accuracy": null,
+      "confidence": null
+    },
+    {
+      "lower": 0.26666666666666666,
+      "upper": 0.3333333333333333,
+      "count": 0,
+      "accuracy": null,
+      "confidence": null
+    },
+    {
+      "lower": 0.3333333333333333,
+      "upper": 0.4,
+      "count": 74,
+      "accuracy": 0.33783783783783783,
+      "confidence": 0.37861058311965495
+    },
+    {
+      "lower": 0.4,
+      "upper": 0.4666666666666667,
+      "count": 299,
+      "accuracy": 0.46488294314381273,
+      "confidence": 0.43932478435344424
+    },
+    {
+      "lower": 0.4666666666666667,
+      "upper": 0.5333333333333333,
+      "count": 451,
+      "accuracy": 0.5299334811529933,
+      "confidence": 0.49956226554706845
+    },
+    {
+      "lower": 0.5333333333333333,
+      "upper": 0.6,
+      "count": 445,
+      "accuracy": 0.5685393258426966,
+      "confidence": 0.5654250524018881
+    },
+    {
+      "lower": 0.6,
+      "upper": 0.6666666666666666,
+      "count": 516,
+      "accuracy": 0.6104651162790697,
+      "confidence": 0.6348571640368033
+    },
+    {
+      "lower": 0.6666666666666666,
+      "upper": 0.7333333333333333,
+      "count": 597,
+      "accuracy": 0.6800670016750419,
+      "confidence": 0.7006168486814228
+    },
+    {
+      "lower": 0.7333333333333333,
+      "upper": 0.8,
+      "count": 781,
+      "accuracy": 0.8156209987195903,
+      "confidence": 0.7674263322248231
+    },
+    {
+      "lower": 0.8,
+      "upper": 0.8666666666666667,
+      "count": 878,
+      "accuracy": 0.9100227790432802,
+      "confidence": 0.8330865993029268
+    },
+    {
+      "lower": 0.8666666666666667,
+      "upper": 0.9333333333333333,
+      "count": 637,
+      "accuracy": 0.9654631083202512,
+      "confidence": 0.8957889133795139
+    },
+    {
+      "lower": 0.9333333333333333,
+      "upper": 1.0,
+      "count": 332,
+      "accuracy": 0.9969879518072289,
+      "confidence": 0.9557369274671211
+    }
+  ],
+  "predictions_sha256": "86801225bff1fc992fbc60be86610a8407b53bee4ef0c6b93a9792cf84191d60",
+  "historical_prediction_check": {
+    "available": true,
+    "file": "results\\xlmr_parallel_arm_sym_kl\\arabic_test_predictions.csv",
+    "agreement": 1.0,
+    "disagreements": 0
+  },
+  "temperature_scaling": {
+    "fitted_on": "english_validation (labeled English only)",
+    "temperature": 0.7415043520385011,
+    "arabic_test_nll": 0.6116941562259837,
+    "arabic_test_ece_15": 0.04437271480627883,
+    "arabic_test_brier": 0.3522436045486015,
+    "arabic_test_mean_confidence": 0.789636078152262
+  }
+}

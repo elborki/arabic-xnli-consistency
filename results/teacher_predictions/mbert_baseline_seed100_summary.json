@@ -1,0 +1,15 @@
+{
+  "model": "C:\\Users\\elbor\\Documents\\ICS590_XNLI_Arabic\\models\\mbert_zero_shot_baseline_seed100\\best_model",
+  "name": "mbert_baseline_seed100",
+  "pairs": 105696,
+  "parallel_data": "C:\\Users\\elbor\\Documents\\ICS590_XNLI_Arabic\\data\\processed\\xnli_en_ar_parallel",
+  "english_accuracy_on_training_pairs": 0.858462004238571,
+  "target_accuracy_on_training_pairs": 0.6376021798365122,
+  "english_target_agreement": 0.6742639267332727,
+  "english_mean_entropy_nats": 0.3435882329940796,
+  "english_mean_max_prob": 0.8739456534385681,
+  "share_english_wrong": 0.141537995761429,
+  "share_english_low_confidence_max_lt_0.6": 0.090230472297911,
+  "npz_sha256": "8e58c59813deda39792a6b1934ee78594946a7b5096ecdf7057102873d2fa031",
+  "created_utc": "2026-11-21T18:29:52.218562+00:00"
+}

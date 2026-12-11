@@ -1,0 +1,26 @@
+{
+  "test_examples": 5010,
+  "alignment": "verified against data/processed/xnli_zero_shot/test",
+  "baseline": {
+    "accuracy": 0.7217564870259481,
+    "macro_f1": 0.7210725136515951
+  },
+  "parallel_consistency": {
+    "accuracy": 0.7451097804391218,
+    "macro_f1": 0.7449977629604457
+  },
+  "change": {
+    "accuracy": 0.023353293413173715,
+    "macro_f1": 0.02392524930885065
+  },
+  "paired_outcomes": {
+    "both_correct": 3476,
+    "both_wrong": 1137,
+    "both_wrong_same_prediction": 1080,
+    "both_wrong_changed_prediction": 57,
+    "baseline_only_correct": 140,
+    "parallel_only_correct": 257,
+    "net_additional_correct": 117
+  },
+  "analysis_policy": "Post-hoc characterization only; outputs must not be used for further hyperparameter or checkpoint selection on this test set."
+}

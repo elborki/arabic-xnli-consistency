@@ -1,0 +1,44 @@
+{
+  "train": {
+    "samples": 392702,
+    "missing_premises": 0,
+    "missing_hypotheses": 2000,
+    "label_counts": {
+      "entailment": 130899,
+      "neutral": 130900,
+      "contradiction": 130903
+    },
+    "average_premise_words": 19.59,
+    "average_hypothesis_words": 10.08,
+    "max_premise_words": 283,
+    "max_hypothesis_words": 62
+  },
+  "test": {
+    "samples": 5010,
+    "missing_premises": 0,
+    "missing_hypotheses": 0,
+    "label_counts": {
+      "entailment": 1670,
+      "neutral": 1670,
+      "contradiction": 1670
+    },
+    "average_premise_words": 16.23,
+    "average_hypothesis_words": 7.98,
+    "max_premise_words": 43,
+    "max_hypothesis_words": 28
+  },
+  "validation": {
+    "samples": 2490,
+    "missing_premises": 0,
+    "missing_hypotheses": 0,
+    "label_counts": {
+      "entailment": 830,
+      "neutral": 830,
+      "contradiction": 830
+    },
+    "average_premise_words": 15.95,
+    "average_hypothesis_words": 7.94,
+    "max_premise_words": 42,
+    "max_hypothesis_words": 22
+  }
+}

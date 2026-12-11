@@ -1,0 +1,166 @@
+{
+  "created_utc": "2026-09-19T15:29:20.822154+00:00",
+  "seeds": [
+    42,
+    13,
+    100
+  ],
+  "data_selection_seed": 42,
+  "frozen_protocol": {
+    "baseline": "English train, English validation selection, Arabic test once",
+    "parallel_consistency": "Same-seed baseline initialization; fixed balanced aligned pairs; English validation selection; Arabic test once"
+  },
+  "individual_runs": [
+    {
+      "seed": 42,
+      "method": "baseline",
+      "accuracy": 0.7217564870259481,
+      "macro_f1": 0.7210725136515951,
+      "weighted_f1": 0.7210725136515952,
+      "best_english_validation_accuracy": 0.8417670682730923,
+      "peak_gpu_memory_gb": 4.897809028625488,
+      "best_checkpoint": "models\\xlmr_zero_shot_baseline\\checkpoint-49088"
+    },
+    {
+      "seed": 42,
+      "method": "parallel_consistency",
+      "accuracy": 0.7451097804391218,
+      "macro_f1": 0.7449977629604457,
+      "weighted_f1": 0.7449977629604457,
+      "best_english_validation_accuracy": 0.840562248995984,
+      "peak_gpu_memory_gb": 5.597397804260254,
+      "best_checkpoint": "models\\xlmr_parallel_consistency\\checkpoint-4000"
+    },
+    {
+      "seed": 13,
+      "method": "baseline",
+      "accuracy": 0.7065868263473054,
+      "macro_f1": 0.7053133409040512,
+      "weighted_f1": 0.7053133409040511,
+      "best_english_validation_accuracy": 0.8385542168674699,
+      "peak_gpu_memory_gb": 4.8918561935424805,
+      "best_checkpoint": "C:\\Users\\elbor\\Documents\\ICS590_XNLI_Arabic\\models\\xlmr_zero_shot_baseline_seed13\\checkpoint-32000"
+    },
+    {
+      "seed": 13,
+      "method": "parallel_consistency",
+      "accuracy": 0.730938123752495,
+      "macro_f1": 0.7304370587776924,
+      "weighted_f1": 0.7304370587776925,
+      "best_english_validation_accuracy": 0.8325301204819278,
+      "peak_gpu_memory_gb": 5.595803260803223,
+      "best_checkpoint": "C:\\Users\\elbor\\Documents\\ICS590_XNLI_Arabic\\models\\xlmr_parallel_consistency_seed13\\checkpoint-6606"
+    },
+    {
+      "seed": 100,
+      "method": "baseline",
+      "accuracy": 0.7209580838323353,
+      "macro_f1": 0.7199315018389676,
+      "weighted_f1": 0.7199315018389676,
+      "best_english_validation_accuracy": 0.8337349397590361,
+      "peak_gpu_memory_gb": 4.894001007080078,
+      "best_checkpoint": "C:\\Users\\elbor\\Documents\\ICS590_XNLI_Arabic\\models\\xlmr_zero_shot_baseline_seed100\\checkpoint-48000"
+    },
+    {
+      "seed": 100,
+      "method": "parallel_consistency",
+      "accuracy": 0.7510978043912175,
+      "macro_f1": 0.7509431380744968,
+      "weighted_f1": 0.7509431380744966,
+      "best_english_validation_accuracy": 0.8369477911646587,
+      "peak_gpu_memory_gb": 5.597395896911621,
+      "best_checkpoint": "C:\\Users\\elbor\\Documents\\ICS590_XNLI_Arabic\\models\\xlmr_parallel_consistency_seed100\\checkpoint-5000"
+    }
+  ],
+  "paired_changes": [
+    {
+      "seed": 42,
+      "accuracy_change": 0.023353293413173715,
+      "macro_f1_change": 0.02392524930885065,
+      "weighted_f1_change": 0.023925249308850538
+    },
+    {
+      "seed": 13,
+      "accuracy_change": 0.024351297405189598,
+      "macro_f1_change": 0.025123717873641205,
+      "weighted_f1_change": 0.025123717873641427
+    },
+    {
+      "seed": 100,
+      "accuracy_change": 0.030139720558882255,
+      "macro_f1_change": 0.03101163623552916,
+      "weighted_f1_change": 0.03101163623552905
+    }
+  ],
+  "aggregate": {
+    "baseline": {
+      "accuracy": {
+        "n": 3,
+        "mean": 0.7164337990685296,
+        "sample_std": 0.008537067162925021,
+        "minimum": 0.7065868263473054,
+        "maximum": 0.7217564870259481
+      },
+      "macro_f1": {
+        "n": 3,
+        "mean": 0.7154391187982047,
+        "sample_std": 0.00878771929799955,
+        "minimum": 0.7053133409040512,
+        "maximum": 0.7210725136515951
+      },
+      "weighted_f1": {
+        "n": 3,
+        "mean": 0.7154391187982047,
+        "sample_std": 0.00878771929799965,
+        "minimum": 0.7053133409040511,
+        "maximum": 0.7210725136515952
+      }
+    },
+    "parallel_consistency": {
+      "accuracy": {
+        "n": 3,
+        "mean": 0.7423819028609447,
+        "sample_std": 0.010352978698179655,
+        "minimum": 0.730938123752495,
+        "maximum": 0.7510978043912175
+      },
+      "macro_f1": {
+        "n": 3,
+        "mean": 0.7421259866042117,
+        "sample_std": 0.010550362392443027,
+        "minimum": 0.7304370587776924,
+        "maximum": 0.7509431380744968
+      },
+      "weighted_f1": {
+        "n": 3,
+        "mean": 0.7421259866042117,
+        "sample_std": 0.010550362392442919,
+        "minimum": 0.7304370587776925,
+        "maximum": 0.7509431380744966
+      }
+    },
+    "paired_change_parallel_minus_baseline": {
+      "accuracy": {
+        "n": 3,
+        "mean": 0.02594810379241519,
+        "sample_std": 0.0036641835829712152,
+        "minimum": 0.023353293413173715,
+        "maximum": 0.030139720558882255
+      },
+      "macro_f1": {
+        "n": 3,
+        "mean": 0.026686867806007004,
+        "sample_std": 0.003792993303703743,
+        "minimum": 0.02392524930885065,
+        "maximum": 0.03101163623552916
+      },
+      "weighted_f1": {
+        "n": 3,
+        "mean": 0.026686867806007004,
+        "sample_std": 0.0037929933037036743,
+        "minimum": 0.023925249308850538,
+        "maximum": 0.03101163623552905
+      }
+    }
+  }
+}

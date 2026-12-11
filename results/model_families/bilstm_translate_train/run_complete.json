@@ -1,0 +1,11 @@
+{
+  "method": "family_bilstm_translate_train",
+  "seed": 42,
+  "completed_utc": "2026-10-16T14:16:25.065960+00:00",
+  "config_sha256": "0d225f3c893457dc961bd465818157eedbf567b553005ebb754d9643deb269d1",
+  "artifacts_sha256": {
+    "arabic_test_predictions.csv": "4da63433bdfe8baedfe3df6d5c0510b1661671d0f7f8c084e9d44012c316ee55",
+    "arabic_test_metrics.json": "d9f5e22ad3e4d22db09838fb0f2daf4fb955c8b0f66ea0a8854188d5f69b74a6",
+    "experiment_config.json": "3921c2d4c55538be453018453f692cfa5077fed34bd34a8423cc9be38f8b45dd"
+  }
+}

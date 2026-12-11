@@ -1,0 +1,14 @@
+{
+  "test_loss": 0.845115065574646,
+  "test_accuracy": 0.6526946107784432,
+  "test_macro_f1": 0.6523493920999797,
+  "test_weighted_f1": 0.6523493920999797,
+  "test_runtime": 4.0959,
+  "test_samples_per_second": 1223.162,
+  "test_steps_per_second": 76.661,
+  "method": "strict_zero_shot_mbert",
+  "experiment_seed": 42,
+  "peak_gpu_memory_gb": 3.0276522636413574,
+  "best_checkpoint": "C:\\Users\\elbor\\Documents\\ICS590_XNLI_Arabic\\models\\mbert_zero_shot_baseline\\checkpoint-49088",
+  "best_english_validation_accuracy": 0.8244979919678714
+}

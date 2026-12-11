@@ -1,0 +1,12 @@
+{
+  "test_accuracy": 0.7554890219560878,
+  "test_macro_f1": 0.7545987710966692,
+  "test_weighted_f1": 0.7545987710966692,
+  "test_nll": 0.6484340370806702,
+  "test_ece_15": 0.09008651237150314,
+  "method": "strict_zero_shot_baseline",
+  "experiment_seed": 100,
+  "test_language": "de",
+  "model_dir": "models\\xlmr_zero_shot_baseline_seed100\\best_model",
+  "note": "shared English-trained model evaluated on this language's XNLI test"
+}

@@ -1,0 +1,11 @@
+{
+  "method": "family_mlp_zero_shot",
+  "seed": 42,
+  "completed_utc": "2026-10-16T13:49:51.287897+00:00",
+  "config_sha256": "b296a1c78a1d3ae900488373721b1945b847c57fb83ca8270c003704c81e04b6",
+  "artifacts_sha256": {
+    "arabic_test_predictions.csv": "5f03db0bb0957178c3baad178b39316cadb3340425de35743ef1ef5bb23a2716",
+    "arabic_test_metrics.json": "4d53ae1efd07c42ca78c640efb6dcc4b9200dc199b5656e8c1c075c70650dd9d",
+    "experiment_config.json": "067bc3d4c53cad92bd64dd4538eed1e581c5a3465099fafa3b2a369b74c84dc2"
+  }
+}

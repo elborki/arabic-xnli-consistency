@@ -1,0 +1,25 @@
+{
+  "arm_train_records": 105696,
+  "parallel_class_counts": {
+    "entailment": 35232,
+    "neutral": 35232,
+    "contradiction": 35232
+  },
+  "selected_source_indices_sha256": "556b052fd963de261e8919a5af6f00fe9f346abfadb23d9271bce2056182cf27",
+  "dataset_provenance": {
+    "parallel_input_fingerprint": "696d05d09fe0865c",
+    "parallel_subset_fingerprint": "dcae01f700a14332",
+    "selected_source_indices_sha256": "556b052fd963de261e8919a5af6f00fe9f346abfadb23d9271bce2056182cf27",
+    "selected_examples": 105696,
+    "selected_record_content_sha256": "e776ecc9e6a8c6c88764b0ae6e69983d3c129f8d51168fc2510878fe8879cc7a",
+    "english_validation_fingerprint": "d43517fc5fa16e08",
+    "arabic_test_fingerprint": "34d687cd3ec671ff",
+    "english_validation_examples": 2490,
+    "arabic_test_examples": 5010,
+    "english_validation_content_sha256": "a195a23e1e0d2a343dc8b910f44721df16f4f2b1c8aded0c5eb305dc158aa9eb",
+    "arabic_test_content_sha256": "d07733f7c8df3ae661fa081eac8db7ede3d1eaa88e2d42ce5341a13e419643bc"
+  },
+  "arm_data_summary": {},
+  "english_validation": 2490,
+  "arabic_test": 5010
+}

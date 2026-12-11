@@ -1,0 +1,72 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 1.0074389747082013,
+    "validation_accuracy": 0.5441767068273092,
+    "validation_macro_f1": 0.5317400723483854,
+    "validation_weighted_f1": 0.5317400723483854
+  },
+  {
+    "epoch": 2,
+    "train_loss": 0.9286728419573279,
+    "validation_accuracy": 0.5208835341365462,
+    "validation_macro_f1": 0.498495278786057,
+    "validation_weighted_f1": 0.498495278786057
+  },
+  {
+    "epoch": 3,
+    "train_loss": 0.9030528556134821,
+    "validation_accuracy": 0.5951807228915663,
+    "validation_macro_f1": 0.5951373249124395,
+    "validation_weighted_f1": 0.5951373249124395
+  },
+  {
+    "epoch": 4,
+    "train_loss": 0.8910966526548898,
+    "validation_accuracy": 0.5839357429718876,
+    "validation_macro_f1": 0.5797882477600991,
+    "validation_weighted_f1": 0.5797882477600991
+  },
+  {
+    "epoch": 5,
+    "train_loss": 0.8902855434455259,
+    "validation_accuracy": 0.6096385542168675,
+    "validation_macro_f1": 0.6092032528732961,
+    "validation_weighted_f1": 0.6092032528732961
+  },
+  {
+    "epoch": 6,
+    "train_loss": 0.8927333126131636,
+    "validation_accuracy": 0.5987951807228916,
+    "validation_macro_f1": 0.5966001881658086,
+    "validation_weighted_f1": 0.5966001881658085
+  },
+  {
+    "epoch": 7,
+    "train_loss": 0.8829334183710833,
+    "validation_accuracy": 0.5718875502008032,
+    "validation_macro_f1": 0.5615326120720657,
+    "validation_weighted_f1": 0.5615326120720658
+  },
+  {
+    "epoch": 8,
+    "train_loss": 0.8789640436957831,
+    "validation_accuracy": 0.6032128514056225,
+    "validation_macro_f1": 0.600717814349947,
+    "validation_weighted_f1": 0.600717814349947
+  },
+  {
+    "epoch": 9,
+    "train_loss": 0.8734459543531315,
+    "validation_accuracy": 0.6369477911646586,
+    "validation_macro_f1": 0.6374067473012291,
+    "validation_weighted_f1": 0.6374067473012291
+  },
+  {
+    "epoch": 10,
+    "train_loss": 0.8665593309977038,
+    "validation_accuracy": 0.6144578313253012,
+    "validation_macro_f1": 0.6138914244717472,
+    "validation_weighted_f1": 0.6138914244717473
+  }
+]

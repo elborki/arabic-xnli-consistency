@@ -1,0 +1,20 @@
+{
+  "target_language": "hi",
+  "source": "facebook/xnli all_languages train (official MT) + facebook/xnli test",
+  "column_note": "target-language text is stored in the arabic_* columns for code compatibility",
+  "records_kept": 390702,
+  "records_removed_incomplete": 2000,
+  "same_records_as_arabic_study": true,
+  "source_indices_sha256": "be3e49bd826a82b41e9068311a7585cb964dd84a957a272c81b4b7a001b6557f",
+  "source_label_distribution": {
+    "entailment": 130318,
+    "neutral": 130121,
+    "contradiction": 130263
+  },
+  "test_rows": 5010,
+  "test_label_distribution": {
+    "entailment": 1670,
+    "neutral": 1670,
+    "contradiction": 1670
+  }
+}

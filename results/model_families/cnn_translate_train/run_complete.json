@@ -1,0 +1,11 @@
+{
+  "method": "family_cnn_translate_train",
+  "seed": 42,
+  "completed_utc": "2026-10-16T14:02:15.326212+00:00",
+  "config_sha256": "6612b115bd9865367808c4f38603b9f55c1d96e8906e56edecd2866d9897bccf",
+  "artifacts_sha256": {
+    "arabic_test_predictions.csv": "3b56d89d03ed35d944d8dbeee56d5336b38f80ba96e7d9d586ad0f5f76c245be",
+    "arabic_test_metrics.json": "bfbf88517a96bf122beed25f8324c4021e245dd2fe6365f816ab876cdc630e25",
+    "experiment_config.json": "2235185b96650fb72c499c560bc6a4fa3219ef70b1213620807271496c5e4257"
+  }
+}

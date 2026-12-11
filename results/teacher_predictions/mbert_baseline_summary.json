@@ -1,0 +1,15 @@
+{
+  "model": "C:\\Users\\elbor\\Documents\\ICS590_XNLI_Arabic\\models\\mbert_zero_shot_baseline\\best_model",
+  "name": "mbert_baseline",
+  "pairs": 105696,
+  "parallel_data": "C:\\Users\\elbor\\Documents\\ICS590_XNLI_Arabic\\data\\processed\\xnli_en_ar_parallel",
+  "english_accuracy_on_training_pairs": 0.8946506963366636,
+  "target_accuracy_on_training_pairs": 0.6377440962761126,
+  "english_target_agreement": 0.6670640326975477,
+  "english_mean_entropy_nats": 0.28714120388031006,
+  "english_mean_max_prob": 0.8971563577651978,
+  "share_english_wrong": 0.10534930366333636,
+  "share_english_low_confidence_max_lt_0.6": 0.06872540115046927,
+  "npz_sha256": "d8e8e99f32772686489bdaa2786caca12a49a95b3e50fd7d2349bee583da2d51",
+  "created_utc": "2026-11-21T05:54:42.791765+00:00"
+}

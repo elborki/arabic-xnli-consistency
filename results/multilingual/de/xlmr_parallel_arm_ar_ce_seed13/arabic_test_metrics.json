@@ -1,0 +1,19 @@
+{
+  "test_loss": 0.5629090666770935,
+  "test_accuracy": 0.7740518962075849,
+  "test_macro_f1": 0.7739363972589198,
+  "test_weighted_f1": 0.7739363972589198,
+  "test_runtime": 3.9691,
+  "test_samples_per_second": 1262.256,
+  "test_steps_per_second": 79.111,
+  "method": "matched_arm_ar_ce",
+  "arm": "ar_ce",
+  "arm_tag": "ar_ce",
+  "experiment_seed": 13,
+  "data_selection_seed": 42,
+  "selected_source_indices_sha256": "556b052fd963de261e8919a5af6f00fe9f346abfadb23d9271bce2056182cf27",
+  "peak_gpu_memory_gb": 4.880868911743164,
+  "best_checkpoint": "C:\\Users\\elbor\\Documents\\ICS590_XNLI_Arabic\\models\\multilingual\\de\\xlmr_parallel_arm_ar_ce_seed13\\checkpoint-4000",
+  "best_english_validation_accuracy": 0.840562248995984,
+  "smoke_test": false
+}

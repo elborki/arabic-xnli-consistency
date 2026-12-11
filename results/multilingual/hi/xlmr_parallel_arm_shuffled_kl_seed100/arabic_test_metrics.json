@@ -1,0 +1,19 @@
+{
+  "test_loss": 0.6656578183174133,
+  "test_accuracy": 0.7227544910179641,
+  "test_macro_f1": 0.7209263025207479,
+  "test_weighted_f1": 0.7209263025207479,
+  "test_runtime": 4.0621,
+  "test_samples_per_second": 1233.352,
+  "test_steps_per_second": 77.3,
+  "method": "matched_arm_shuffled_kl",
+  "arm": "shuffled_kl",
+  "arm_tag": "shuffled_kl",
+  "experiment_seed": 100,
+  "data_selection_seed": 42,
+  "selected_source_indices_sha256": "556b052fd963de261e8919a5af6f00fe9f346abfadb23d9271bce2056182cf27",
+  "peak_gpu_memory_gb": 5.597472190856934,
+  "best_checkpoint": "C:\\Users\\elbor\\Documents\\ICS590_XNLI_Arabic\\models\\multilingual\\hi\\xlmr_parallel_arm_shuffled_kl_seed100\\checkpoint-4000",
+  "best_english_validation_accuracy": 0.8361445783132531,
+  "smoke_test": false
+}

@@ -1,0 +1,14 @@
+{
+  "test_loss": 0.7486329078674316,
+  "test_accuracy": 0.7065868263473054,
+  "test_macro_f1": 0.7053133409040512,
+  "test_weighted_f1": 0.7053133409040511,
+  "test_runtime": 4.1349,
+  "test_samples_per_second": 1211.626,
+  "test_steps_per_second": 75.938,
+  "method": "strict_zero_shot_baseline",
+  "experiment_seed": 13,
+  "peak_gpu_memory_gb": 4.8918561935424805,
+  "best_checkpoint": "C:\\Users\\elbor\\Documents\\ICS590_XNLI_Arabic\\models\\xlmr_zero_shot_baseline_seed13\\checkpoint-32000",
+  "best_english_validation_accuracy": 0.8385542168674699
+}

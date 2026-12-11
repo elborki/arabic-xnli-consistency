@@ -1,0 +1,18 @@
+{
+  "baseline": {
+    "accuracy_change": 0.023353293413173715,
+    "macro_f1_change": 0.02392524930885065
+  },
+  "ce_t090": {
+    "accuracy_change": 0.018163672654690655,
+    "macro_f1_change": 0.018659960762000605
+  },
+  "rdrop_t090": {
+    "accuracy_change": 0.01876247504990025,
+    "macro_f1_change": 0.019319837429089937
+  },
+  "source_replay_t090": {
+    "accuracy_change": 0.020958083832335328,
+    "macro_f1_change": 0.020949379696322712
+  }
+}

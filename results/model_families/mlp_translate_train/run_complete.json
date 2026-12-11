@@ -1,0 +1,11 @@
+{
+  "method": "family_mlp_translate_train",
+  "seed": 42,
+  "completed_utc": "2026-10-16T13:51:12.757346+00:00",
+  "config_sha256": "d5fe61c9a0a3335acc72e772ac524dc4ba40c0875088cadeceaf47e3830d4b15",
+  "artifacts_sha256": {
+    "arabic_test_predictions.csv": "d838610152658e4bf91945848bc7b46ab92f1a856f2414b40d7d2ca8c46cc92b",
+    "arabic_test_metrics.json": "fe26dff7df412bda05ae28b434a1e81676ce109f8addfced2795d9c4339c669c",
+    "experiment_config.json": "a186ed1930dcde05f889a112fb70a9ee29dc855a76ac3f5cca36ea4eb9e97807"
+  }
+}

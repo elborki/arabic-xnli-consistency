@@ -1,0 +1,13 @@
+{
+  "model_tokenizer": "FacebookAI/xlm-roberta-base",
+  "sample_size": 20000,
+  "minimum_tokens": 8,
+  "p50_tokens": 47,
+  "p90_tokens": 79,
+  "p95_tokens": 91,
+  "p99_tokens": 120,
+  "maximum_tokens": 314,
+  "coverage_at_64": 76.72,
+  "coverage_at_128": 99.31,
+  "coverage_at_256": 99.97
+}

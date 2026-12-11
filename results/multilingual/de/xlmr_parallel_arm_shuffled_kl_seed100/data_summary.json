@@ -1,0 +1,30 @@
+{
+  "arm_train_records": 105696,
+  "parallel_class_counts": {
+    "entailment": 35232,
+    "neutral": 35232,
+    "contradiction": 35232
+  },
+  "selected_source_indices_sha256": "556b052fd963de261e8919a5af6f00fe9f346abfadb23d9271bce2056182cf27",
+  "dataset_provenance": {
+    "parallel_input_fingerprint": "ecb6f4a8719aeda2",
+    "parallel_subset_fingerprint": "81b4c246a6f1c44c",
+    "selected_source_indices_sha256": "556b052fd963de261e8919a5af6f00fe9f346abfadb23d9271bce2056182cf27",
+    "selected_examples": 105696,
+    "selected_record_content_sha256": "3bf92c39dfade95687c3783e2224dae7d768baa31c3f8f9c671a28c3fec804fb",
+    "english_validation_fingerprint": "d43517fc5fa16e08",
+    "arabic_test_fingerprint": "e95b9e20a68c00ed",
+    "english_validation_examples": 2490,
+    "arabic_test_examples": 5010,
+    "english_validation_content_sha256": "a195a23e1e0d2a343dc8b910f44721df16f4f2b1c8aded0c5eb305dc158aa9eb",
+    "arabic_test_content_sha256": "6047374e44d32ab7355db585237209dceac2f642e030cf62a4d6e911c3d74010"
+  },
+  "arm_data_summary": {
+    "shuffle_seed": 1042,
+    "partner_source_indices_sha256": "fa2e34c7e9f3c55554e0b88a959c11f8630804facfcddcf95c564a97eb2655df",
+    "rows_with_own_arabic": 0,
+    "rows_with_same_label_partner": 105696
+  },
+  "english_validation": 2490,
+  "arabic_test": 5010
+}

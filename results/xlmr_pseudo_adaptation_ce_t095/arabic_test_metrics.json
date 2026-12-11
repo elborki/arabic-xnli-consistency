@@ -1,0 +1,22 @@
+{
+  "test_loss": 1.8761862516403198,
+  "test_accuracy": 0.7201596806387226,
+  "test_macro_f1": 0.7189059776967435,
+  "test_weighted_f1": 0.7189059776967436,
+  "test_runtime": 3.7261,
+  "test_samples_per_second": 1344.553,
+  "test_steps_per_second": 84.269,
+  "peak_gpu_memory_gb": 4.891976356506348,
+  "best_checkpoint": "models\\xlmr_pseudo_adaptation_ce_t095\\checkpoint-2862",
+  "best_english_validation_accuracy": 0.8365461847389558,
+  "accuracy_change_from_baseline": -0.00159680638722548,
+  "macro_f1_change_from_baseline": -0.0021665359548516117,
+  "accuracy_change_from_ce_t090": -0.00678642714570854,
+  "macro_f1_change_from_ce_t090": -0.007431824501701656,
+  "accuracy_change_from_rdrop_t090": -0.0061876247504989434,
+  "macro_f1_change_from_rdrop_t090": -0.006771947834612324,
+  "accuracy_change_from_source_replay_t090": -0.003992015968063867,
+  "macro_f1_change_from_source_replay_t090": -0.005142405567379549,
+  "accuracy_change_from_ce_t085": -0.00159680638722548,
+  "macro_f1_change_from_ce_t085": -0.001630253453397068
+}

@@ -1,0 +1,74 @@
+{
+  "protocol": {
+    "teacher": "models\\xlmr_zero_shot_baseline\\best_model",
+    "calibration_data": "English XNLI validation labels only",
+    "adaptation_pool": "Arabic translated XNLI train treated as unlabeled",
+    "arabic_gold_labels_used": false
+  },
+  "calibration": {
+    "temperature": 1.2896333932876587,
+    "english_validation_samples": 2490,
+    "accuracy": 0.8413654618473896,
+    "nll_before": 0.4335317313671112,
+    "nll_after": 0.4176549017429352,
+    "ece_before": 0.04949443585662003,
+    "ece_after": 0.013196066297201776
+  },
+  "arabic_pool_size": 390702,
+  "overall_pseudo_label_counts": {
+    "entailment": 121076,
+    "neutral": 143622,
+    "contradiction": 126004
+  },
+  "mean_confidence": 0.7732053399085999,
+  "mean_margin": 0.6073476672172546,
+  "mean_entropy": 0.5645917654037476,
+  "thresholds": {
+    "0.80": {
+      "selected_count": 203384,
+      "selected_percent": 52.056,
+      "mean_confidence": 0.9158778190612793,
+      "class_counts": {
+        "entailment": 60808,
+        "neutral": 68964,
+        "contradiction": 73612
+      },
+      "smallest_class_count": 60808
+    },
+    "0.85": {
+      "selected_count": 168687,
+      "selected_percent": 43.1754,
+      "mean_confidence": 0.9344344139099121,
+      "class_counts": {
+        "entailment": 49392,
+        "neutral": 55714,
+        "contradiction": 63581
+      },
+      "smallest_class_count": 49392
+    },
+    "0.90": {
+      "selected_count": 127896,
+      "selected_percent": 32.7349,
+      "mean_confidence": 0.9531177878379822,
+      "class_counts": {
+        "entailment": 35232,
+        "neutral": 40991,
+        "contradiction": 51673
+      },
+      "smallest_class_count": 35232
+    },
+    "0.95": {
+      "selected_count": 74003,
+      "selected_percent": 18.941,
+      "mean_confidence": 0.9724869728088379,
+      "class_counts": {
+        "entailment": 15262,
+        "neutral": 22699,
+        "contradiction": 36042
+      },
+      "smallest_class_count": 15262
+    }
+  },
+  "peak_gpu_memory_gb": 1.1322813034057617,
+  "output_dataset": "data\\processed\\xnli_ar_pseudo_scored"
+}

@@ -1,0 +1,6 @@
+{
+  "parallel_consistency_same_seed": {
+    "arm_minus_reference_accuracy": -0.0013972055888223922,
+    "arm_minus_reference_macro_f1": -0.001643630901989157
+  }
+}

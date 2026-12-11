@@ -1,0 +1,23 @@
+{
+  "family": "bilstm",
+  "regime": "translate_train",
+  "seed": 42,
+  "encoder": "FacebookAI/xlm-roberta-base@e73636d4f797dec63c3081bb6ed5c7b0bb3f2089",
+  "frozen_encoder": true,
+  "max_length": 128,
+  "batch_size": 64,
+  "learning_rate": 0.001,
+  "optimizer": "AdamW(weight_decay=0.01)",
+  "epochs": 3,
+  "selection": "English validation accuracy",
+  "final_evaluation": "Arabic test once",
+  "selected_source_indices_sha256": "556b052fd963de261e8919a5af6f00fe9f346abfadb23d9271bce2056182cf27",
+  "data_selection_seed": 42,
+  "smoke_test": false,
+  "arabic_gold_labels_used_for_training_or_selection": false,
+  "runtime": {
+    "python": "3.11.9",
+    "torch": "2.14.0+cu126",
+    "transformers": "5.16.1"
+  }
+}

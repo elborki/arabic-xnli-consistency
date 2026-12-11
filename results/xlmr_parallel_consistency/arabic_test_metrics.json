@@ -1,0 +1,12 @@
+{
+  "test_loss": 0.6227610111236572,
+  "test_accuracy": 0.7451097804391218,
+  "test_macro_f1": 0.7449977629604457,
+  "test_weighted_f1": 0.7449977629604457,
+  "test_runtime": 3.7607,
+  "test_samples_per_second": 1332.188,
+  "test_steps_per_second": 83.494,
+  "peak_gpu_memory_gb": 5.597397804260254,
+  "best_checkpoint": "models\\xlmr_parallel_consistency\\checkpoint-4000",
+  "best_english_validation_accuracy": 0.840562248995984
+}

@@ -1,0 +1,41 @@
+{
+  "method": "strict_zero_shot_mbert",
+  "protocol": {
+    "train": "English XNLI train",
+    "validation": "English XNLI validation",
+    "test": "Arabic XNLI test",
+    "arabic_labels_used_during_training_or_selection": false
+  },
+  "model_name": "google-bert/bert-base-multilingual-cased",
+  "seed": 42,
+  "max_length": 128,
+  "train_batch_size": 8,
+  "eval_batch_size": 16,
+  "gradient_accumulation_steps": 2,
+  "effective_batch_size": 16,
+  "num_epochs": 2,
+  "learning_rate": 2e-05,
+  "weight_decay": 0.01,
+  "warmup_steps": 2945,
+  "eval_save_steps": 4000,
+  "precision": "bf16",
+  "gradient_checkpointing": true,
+  "dataset_sizes": {
+    "train": 392702,
+    "validation": 2490,
+    "test": 5010
+  },
+  "versions": {
+    "python": "3.11.9",
+    "pytorch": "2.14.0+cu126",
+    "transformers": "5.16.1",
+    "datasets": "5.0.1",
+    "scikit_learn": "1.9.0",
+    "cuda_runtime": "12.6"
+  },
+  "hardware": {
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+    "bf16_supported": true,
+    "operating_system": "Windows-10-10.0.26300-SP0"
+  }
+}

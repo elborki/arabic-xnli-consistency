@@ -1,0 +1,16 @@
+{
+  "test_loss": 2.0314297676086426,
+  "test_accuracy": 0.7263473053892215,
+  "test_macro_f1": 0.7256779255313558,
+  "test_weighted_f1": 0.7256779255313559,
+  "test_runtime": 4.1123,
+  "test_samples_per_second": 1218.299,
+  "test_steps_per_second": 76.356,
+  "peak_gpu_memory_gb": 5.598307132720947,
+  "best_checkpoint": "models\\xlmr_pseudo_adaptation_rdrop_t090\\checkpoint-6000",
+  "best_english_validation_accuracy": 0.8401606425702811,
+  "accuracy_change_from_baseline": 0.004590818363273463,
+  "macro_f1_change_from_baseline": 0.004605411879760712,
+  "accuracy_change_from_ce_adaptation": -0.0005988023952095967,
+  "macro_f1_change_from_ce_adaptation": -0.0006598766670893319
+}

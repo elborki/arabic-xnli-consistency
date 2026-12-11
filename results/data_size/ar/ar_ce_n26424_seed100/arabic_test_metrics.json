@@ -1,0 +1,19 @@
+{
+  "test_loss": 0.6200395822525024,
+  "test_accuracy": 0.7431137724550898,
+  "test_macro_f1": 0.743238916387002,
+  "test_weighted_f1": 0.743238916387002,
+  "test_runtime": 3.8755,
+  "test_samples_per_second": 1292.751,
+  "test_steps_per_second": 81.023,
+  "method": "matched_arm_ar_ce_n26424",
+  "arm": "ar_ce",
+  "arm_tag": "ar_ce_n26424",
+  "experiment_seed": 100,
+  "data_selection_seed": 42,
+  "selected_source_indices_sha256": "34ead6e912385f6f8876258caf4da9b459cb5bac6d70f110ffcc823e2ac4fb70",
+  "peak_gpu_memory_gb": 4.882331848144531,
+  "best_checkpoint": "C:\\Users\\elbor\\Documents\\ICS590_XNLI_Arabic\\models\\data_size\\ar\\ar_ce_n26424_seed100\\checkpoint-1000",
+  "best_english_validation_accuracy": 0.8361445783132531,
+  "smoke_test": false
+}

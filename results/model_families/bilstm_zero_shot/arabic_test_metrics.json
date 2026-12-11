@@ -1,0 +1,14 @@
+{
+  "test_accuracy": 0.5888223552894212,
+  "test_macro_f1": 0.5819697195750916,
+  "test_weighted_f1": 0.5819697195750916,
+  "method": "family_bilstm_zero_shot",
+  "family": "bilstm",
+  "regime": "zero_shot",
+  "experiment_seed": 42,
+  "best_epoch": 3,
+  "best_english_validation_accuracy": 0.6967871485943775,
+  "trainable_parameters": 2102787,
+  "runtime_seconds": 417.0,
+  "peak_gpu_memory_gb": 1.312178611755371
+}

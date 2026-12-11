@@ -1,0 +1,103 @@
+{
+  "human_vs_model": {
+    "label_agreement": 0.6166666666666667,
+    "label_kappa": 0.29194458696767583,
+    "problem_agreement": 0.7166666666666667,
+    "problem_kappa": 0.4269662921348315,
+    "n": 60
+  },
+  "confusion_human_rows_model_cols": {
+    "E": {
+      "E": 4,
+      "N": 8,
+      "C": 1
+    },
+    "N": {
+      "E": 2,
+      "N": 27,
+      "C": 4
+    },
+    "C": {
+      "E": 0,
+      "N": 8,
+      "C": 6
+    }
+  },
+  "bands": {
+    "low_0_10": {
+      "n": 15,
+      "human_gold": 6,
+      "human_gold_ci": [
+        0.19824228082594664,
+        0.642535572434923
+      ],
+      "model_gold": 10,
+      "human_model": 11,
+      "human_flagged": 11,
+      "model_flagged": 6
+    },
+    "mid_10_50": {
+      "n": 15,
+      "human_gold": 13,
+      "human_gold_ci": [
+        0.6211750079348376,
+        0.9626395301086407
+      ],
+      "model_gold": 9,
+      "human_model": 9,
+      "human_flagged": 10,
+      "model_flagged": 7
+    },
+    "high_50_100": {
+      "n": 15,
+      "human_gold": 9,
+      "human_gold_ci": [
+        0.357464427565077,
+        0.8017577191740534
+      ],
+      "model_gold": 11,
+      "human_model": 9,
+      "human_flagged": 4,
+      "model_flagged": 3
+    },
+    "human_translated": {
+      "n": 15,
+      "human_gold": 10,
+      "human_gold_ci": [
+        0.41713125151212976,
+        0.8482389930530876
+      ],
+      "model_gold": 12,
+      "human_model": 8,
+      "human_flagged": 4,
+      "model_flagged": 4
+    }
+  },
+  "mt_all": {
+    "n": 45,
+    "human_gold": 28,
+    "model_gold": 30
+  },
+  "all60": {
+    "human_gold": 38,
+    "model_gold": 42
+  },
+  "human_label_dist": {
+    "N": 33,
+    "E": 13,
+    "C": 14
+  },
+  "model_label_dist_on_60": {
+    "N": 43,
+    "E": 6,
+    "C": 11
+  },
+  "gold_to_human": {
+    "E->N": 5,
+    "C->N": 6,
+    "C->E": 1,
+    "N->C": 3,
+    "E->C": 1,
+    "N->E": 6
+  }
+}

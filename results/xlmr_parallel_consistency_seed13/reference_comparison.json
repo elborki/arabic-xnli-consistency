@@ -1,0 +1,18 @@
+{
+  "baseline_same_seed": {
+    "accuracy_change": 0.024351297405189598,
+    "macro_f1_change": 0.025123717873641205
+  },
+  "ce_t090_seed42_fixed_reference": {
+    "accuracy_change": 0.003992015968063867,
+    "macro_f1_change": 0.004099256579247257
+  },
+  "rdrop_t090_seed42_fixed_reference": {
+    "accuracy_change": 0.004590818363273463,
+    "macro_f1_change": 0.004759133246336589
+  },
+  "source_replay_t090_seed42_fixed_reference": {
+    "accuracy_change": 0.00678642714570854,
+    "macro_f1_change": 0.006388675513569364
+  }
+}

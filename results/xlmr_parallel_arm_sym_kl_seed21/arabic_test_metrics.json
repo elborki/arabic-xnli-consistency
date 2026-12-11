@@ -1,0 +1,19 @@
+{
+  "test_loss": 0.5993183851242065,
+  "test_accuracy": 0.7532934131736527,
+  "test_macro_f1": 0.7533615757022952,
+  "test_weighted_f1": 0.7533615757022953,
+  "test_runtime": 4.0589,
+  "test_samples_per_second": 1234.321,
+  "test_steps_per_second": 77.361,
+  "method": "matched_arm_sym_kl",
+  "arm": "sym_kl",
+  "arm_tag": "sym_kl",
+  "experiment_seed": 21,
+  "data_selection_seed": 42,
+  "selected_source_indices_sha256": "556b052fd963de261e8919a5af6f00fe9f346abfadb23d9271bce2056182cf27",
+  "peak_gpu_memory_gb": 5.594539642333984,
+  "best_checkpoint": "C:\\Users\\elbor\\Documents\\ICS590_XNLI_Arabic\\models\\xlmr_parallel_arm_sym_kl_seed21\\checkpoint-5000",
+  "best_english_validation_accuracy": 0.8417670682730923,
+  "smoke_test": false
+}

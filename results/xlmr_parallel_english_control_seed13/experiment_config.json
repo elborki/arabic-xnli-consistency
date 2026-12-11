@@ -1,0 +1,32 @@
+{
+  "method": "matched_english_only_continued_training",
+  "purpose": "matched control for additional English supervision",
+  "objective": "CE(source_label, English) only",
+  "loss_runtime": {
+    "trainer": "CrossLingualConsistencyTrainer (English-only standard-input branch)",
+    "model_accepts_loss_kwargs": true,
+    "loss_is_scaled_for_ga": null,
+    "num_items_in_batch_policy": "ignored, matching historical consistency trainer",
+    "accelerate": "1.14.0"
+  },
+  "removed_components": [
+    "Arabic forward pass",
+    "directional KL"
+  ],
+  "matched_against": "cross_lingual_consistency_distillation",
+  "seed": 13,
+  "data_selection_seed": 42,
+  "selected_source_indices_sha256": "556b052fd963de261e8919a5af6f00fe9f346abfadb23d9271bce2056182cf27",
+  "samples_per_class": 35232,
+  "max_length": 128,
+  "effective_batch_size": 16,
+  "optimizer_steps": 6606,
+  "learning_rate": 5e-06,
+  "epochs": 1,
+  "model_selection": "English validation accuracy only",
+  "final_evaluation": "Arabic test once after selection",
+  "python": "3.11.9",
+  "torch": "2.14.0+cu126",
+  "cuda": "12.6",
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+}

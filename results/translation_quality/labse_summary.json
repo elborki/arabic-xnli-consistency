@@ -1,0 +1,98 @@
+{
+  "model": "setu4993/LaBSE",
+  "model_revision": "5afa72968dfe068421082cbc30411073b15a6693",
+  "pooling": "pooler_output, L2-normalized (LaBSE model card)",
+  "combine": "min",
+  "scope": "selected",
+  "smoke_test": false,
+  "samples_per_class": 35232,
+  "records_scored": 105696,
+  "selected_source_indices_sha256": "556b052fd963de261e8919a5af6f00fe9f346abfadb23d9271bce2056182cf27",
+  "data_selection_seed": 42,
+  "scores_csv": "results\\translation_quality\\labse_pair_scores.csv",
+  "scores_csv_sha256": "99481e8ae8b788b1c4caa75eea67e239dfa9ea010468a4643995adbb43cb2258",
+  "unique_texts": {
+    "english_premise": 78534,
+    "arabic_premise": 78437,
+    "english_hypothesis": 105542,
+    "arabic_hypothesis": 105367
+  },
+  "similarity": {
+    "mean": 0.8109101057052612,
+    "sd": 0.1352226883172989,
+    "p1": 0.10941807925701141,
+    "p5": 0.6159451007843018,
+    "p10": 0.7018505334854126,
+    "p25": 0.7849104404449463,
+    "p50": 0.8441372513771057,
+    "p75": 0.8845325708389282,
+    "p90": 0.9104289412498474,
+    "p95": 0.9230564832687378,
+    "p99": 0.9430209994316101
+  },
+  "similarity_premise": {
+    "mean": 0.8586232662200928,
+    "sd": 0.07586678117513657,
+    "p1": 0.5800187587738037,
+    "p5": 0.71763676404953,
+    "p10": 0.7684762477874756,
+    "p25": 0.8297865390777588,
+    "p50": 0.8761882185935974,
+    "p75": 0.9082842469215393,
+    "p90": 0.9296292066574097,
+    "p95": 0.9402458667755127,
+    "p99": 0.9588345885276794
+  },
+  "similarity_hypothesis": {
+    "mean": 0.8411006927490234,
+    "sd": 0.13574276864528656,
+    "p1": 0.10968290269374847,
+    "p5": 0.6600549221038818,
+    "p10": 0.7374040484428406,
+    "p25": 0.8168333172798157,
+    "p50": 0.8743504285812378,
+    "p75": 0.913324773311615,
+    "p90": 0.9374507069587708,
+    "p95": 0.9486238956451416,
+    "p99": 0.9650067090988159
+  },
+  "random_pair_control": {
+    "pairs": 5000,
+    "mean": 0.09161436557769775,
+    "sd": 0.07222042232751846,
+    "p1": -0.06610741466283798,
+    "p5": -0.02487047389149666,
+    "p10": 0.00052236596820876,
+    "p25": 0.042285315692424774,
+    "p50": 0.09054021537303925,
+    "p75": 0.1392129361629486,
+    "p90": 0.18252137303352356,
+    "p95": 0.2123393565416336,
+    "p99": 0.2644457221031189
+  },
+  "aligned_above_random_p99": 0.9777569633666364,
+  "per_label_mean_similarity": {
+    "entailment": 0.8117482662200928,
+    "neutral": 0.8104072213172913,
+    "contradiction": 0.810575008392334
+  },
+  "gate_preview": {
+    "low_percentile": 5.0,
+    "high_percentile": 25.0,
+    "low_threshold": 0.61594475,
+    "high_threshold": 0.78491075,
+    "mean_weight": 0.8848424091590052,
+    "zero_weight_records": 5285,
+    "full_weight_records": 79272
+  },
+  "runtime_seconds": 110.0,
+  "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "script_sha256": "293835d921025645a6bc14b0177bf3860db76609304f7bcd99fa5cfc3f736ab4",
+  "runtime": {
+    "python": "3.11.9",
+    "torch": "2.14.0+cu126",
+    "transformers": "5.16.1",
+    "datasets": "5.0.1"
+  },
+  "note": "No NLI labels or Arabic gold labels are used to compute these scores."
+}

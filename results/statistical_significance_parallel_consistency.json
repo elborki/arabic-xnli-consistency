@@ -1,0 +1,112 @@
+{
+  "method": "paired bootstrap plus exact McNemar tests",
+  "candidate": "parallel_consistency",
+  "confidence_level": 0.95,
+  "familywise_alpha": 0.05,
+  "multiple_comparison_correction": "Holm for the two McNemar tests",
+  "macro_f1_multiple_comparison_correction": "Holm for the two paired-bootstrap tail probabilities",
+  "inference_scope": "Uncertainty across the fixed Arabic test examples for one training seed; does not measure training-seed variance.",
+  "prediction_files": {
+    "baseline": "results\\xlmr_zero_shot_baseline\\arabic_test_predictions.csv",
+    "ce_t090": "results\\xlmr_pseudo_adaptation_ce_t090\\arabic_test_predictions.csv",
+    "parallel_consistency": "results\\xlmr_parallel_consistency\\arabic_test_predictions.csv"
+  },
+  "comparisons": {
+    "baseline_vs_parallel_consistency": {
+      "paired_examples": 5010,
+      "reference": {
+        "accuracy": 0.7217564870259481,
+        "macro_f1": 0.7210725136515951
+      },
+      "candidate": {
+        "accuracy": 0.7451097804391218,
+        "macro_f1": 0.7449977629604457
+      },
+      "observed_difference": {
+        "accuracy": 0.023353293413173715,
+        "macro_f1": 0.02392524930885065
+      },
+      "paired_bootstrap": {
+        "samples": 10000,
+        "seed": 2026,
+        "accuracy_difference": {
+          "mean_difference": 0.023295049900199597,
+          "median_difference": 0.023353293413173604,
+          "confidence_level": 0.95,
+          "ci_lower": 0.015568862275449069,
+          "ci_upper": 0.03113772455089825,
+          "bootstrap_two_sided_tail_probability": 0.00019998000199980003
+        },
+        "macro_f1_difference": {
+          "mean_difference": 0.02386818210706883,
+          "median_difference": 0.023875640477046267,
+          "confidence_level": 0.95,
+          "ci_lower": 0.016026829532176164,
+          "ci_upper": 0.031773991434245794,
+          "bootstrap_two_sided_tail_probability": 0.00019998000199980003,
+          "holm_adjusted_tail_probability": 0.00039996000399960006,
+          "significant_holm_at_0.05": true
+        }
+      },
+      "mcnemar_exact": {
+        "both_correct": 3476,
+        "both_wrong": 1137,
+        "reference_only_correct": 140,
+        "candidate_only_correct": 257,
+        "discordant_pairs": 397,
+        "p_value": 4.5357306631695394e-09,
+        "significant_raw_at_0.05": true,
+        "holm_adjusted_p_value": 9.071461326339079e-09,
+        "significant_holm_at_0.05": true
+      }
+    },
+    "ce_t090_vs_parallel_consistency": {
+      "paired_examples": 5010,
+      "reference": {
+        "accuracy": 0.7269461077844311,
+        "macro_f1": 0.7263378021984451
+      },
+      "candidate": {
+        "accuracy": 0.7451097804391218,
+        "macro_f1": 0.7449977629604457
+      },
+      "observed_difference": {
+        "accuracy": 0.018163672654690655,
+        "macro_f1": 0.018659960762000605
+      },
+      "paired_bootstrap": {
+        "samples": 10000,
+        "seed": 2026,
+        "accuracy_difference": {
+          "mean_difference": 0.018134051896207582,
+          "median_difference": 0.018163672654690655,
+          "confidence_level": 0.95,
+          "ci_lower": 0.009980039920159611,
+          "ci_upper": 0.026546906187624786,
+          "bootstrap_two_sided_tail_probability": 0.00019998000199980003
+        },
+        "macro_f1_difference": {
+          "mean_difference": 0.018630838726772857,
+          "median_difference": 0.01867332660309101,
+          "confidence_level": 0.95,
+          "ci_lower": 0.010304706876203145,
+          "ci_upper": 0.027013451533968044,
+          "bootstrap_two_sided_tail_probability": 0.00019998000199980003,
+          "holm_adjusted_tail_probability": 0.00039996000399960006,
+          "significant_holm_at_0.05": true
+        }
+      },
+      "mcnemar_exact": {
+        "both_correct": 3459,
+        "both_wrong": 1094,
+        "reference_only_correct": 183,
+        "candidate_only_correct": 274,
+        "discordant_pairs": 457,
+        "p_value": 2.4102375702379205e-05,
+        "significant_raw_at_0.05": true,
+        "holm_adjusted_p_value": 2.4102375702379205e-05,
+        "significant_holm_at_0.05": true
+      }
+    }
+  }
+}

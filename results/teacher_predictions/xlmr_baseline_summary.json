@@ -1,0 +1,15 @@
+{
+  "model": "C:\\Users\\elbor\\Documents\\ICS590_XNLI_Arabic\\models\\xlmr_zero_shot_baseline\\best_model",
+  "name": "xlmr_baseline",
+  "pairs": 105696,
+  "parallel_data": "C:\\Users\\elbor\\Documents\\ICS590_XNLI_Arabic\\data\\processed\\xnli_en_ar_parallel",
+  "english_accuracy_on_training_pairs": 0.8942154859218892,
+  "target_accuracy_on_training_pairs": 0.7272271419921283,
+  "english_target_agreement": 0.7647214653345443,
+  "english_mean_entropy_nats": 0.2679910361766815,
+  "english_mean_max_prob": 0.9037514328956604,
+  "share_english_wrong": 0.1057845140781108,
+  "share_english_low_confidence_max_lt_0.6": 0.06268922191946714,
+  "npz_sha256": "00b4996f0c83f7690ab6795c053dab91fcff2864b199937d0b62b72d3a3e790e",
+  "created_utc": "2026-11-20T22:05:00.141422+00:00"
+}

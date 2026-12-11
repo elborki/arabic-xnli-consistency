@@ -1,0 +1,14 @@
+{
+  "test_loss": 0.6333324313163757,
+  "test_accuracy": 0.730938123752495,
+  "test_macro_f1": 0.7304370587776924,
+  "test_weighted_f1": 0.7304370587776925,
+  "test_runtime": 4.0721,
+  "test_samples_per_second": 1230.336,
+  "test_steps_per_second": 77.111,
+  "method": "cross_lingual_consistency_distillation",
+  "experiment_seed": 13,
+  "peak_gpu_memory_gb": 5.595803260803223,
+  "best_checkpoint": "C:\\Users\\elbor\\Documents\\ICS590_XNLI_Arabic\\models\\xlmr_parallel_consistency_seed13\\checkpoint-6606",
+  "best_english_validation_accuracy": 0.8325301204819278
+}

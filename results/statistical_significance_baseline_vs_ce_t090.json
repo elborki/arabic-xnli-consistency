@@ -1,0 +1,45 @@
+{
+  "comparison": "XLM-R baseline vs CE pseudo-label adaptation at threshold 0.90",
+  "paired_examples": 5010,
+  "bootstrap_samples": 10000,
+  "bootstrap_seed": 2026,
+  "baseline": {
+    "accuracy": 0.7217564870259481,
+    "macro_f1": 0.7210725136515951
+  },
+  "adapted": {
+    "accuracy": 0.7269461077844311,
+    "macro_f1": 0.7263378021984451
+  },
+  "observed_difference": {
+    "accuracy": 0.00518962075848306,
+    "macro_f1": 0.005265288546850044
+  },
+  "paired_bootstrap": {
+    "accuracy_difference": {
+      "mean_difference": 0.005160998003992015,
+      "median_difference": 0.00518962075848306,
+      "confidence_level": 0.95,
+      "ci_lower": -0.001996007984031989,
+      "ci_upper": 0.012375249500997998,
+      "bootstrap_two_sided_tail_probability": 0.16398360163983602
+    },
+    "macro_f1_difference": {
+      "mean_difference": 0.005237343380295976,
+      "median_difference": 0.005239751604676657,
+      "confidence_level": 0.95,
+      "ci_lower": -0.0019018002572174068,
+      "ci_upper": 0.012436091546382071,
+      "bootstrap_two_sided_tail_probability": 0.1491850814918508
+    }
+  },
+  "mcnemar_exact": {
+    "both_correct": 3465,
+    "both_wrong": 1217,
+    "baseline_only_correct": 151,
+    "adapted_only_correct": 177,
+    "discordant_pairs": 328,
+    "p_value": 0.16736782956096968,
+    "significant_at_0.05": false
+  }
+}

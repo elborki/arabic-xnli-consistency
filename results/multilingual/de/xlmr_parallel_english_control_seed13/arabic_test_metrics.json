@@ -1,0 +1,12 @@
+{
+  "test_accuracy": 0.7504990019960079,
+  "test_macro_f1": 0.7495536898070195,
+  "test_weighted_f1": 0.7495536898070194,
+  "test_nll": 0.6644044133942304,
+  "test_ece_15": 0.09179358179232441,
+  "method": "matched_english_only_continued_training",
+  "experiment_seed": 13,
+  "test_language": "de",
+  "model_dir": "models\\xlmr_parallel_english_control_seed13\\best_model",
+  "note": "shared English-trained model evaluated on this language's XNLI test"
+}

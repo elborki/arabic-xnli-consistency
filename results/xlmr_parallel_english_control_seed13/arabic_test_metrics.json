@@ -1,0 +1,16 @@
+{
+  "test_loss": 0.7703887224197388,
+  "test_accuracy": 0.706187624750499,
+  "test_macro_f1": 0.7044841531994407,
+  "test_weighted_f1": 0.7044841531994408,
+  "test_runtime": 4.0949,
+  "test_samples_per_second": 1223.459,
+  "test_steps_per_second": 76.68,
+  "method": "matched_english_only_continued_training",
+  "experiment_seed": 13,
+  "data_selection_seed": 42,
+  "selected_source_indices_sha256": "556b052fd963de261e8919a5af6f00fe9f346abfadb23d9271bce2056182cf27",
+  "peak_gpu_memory_gb": 4.8815717697143555,
+  "best_checkpoint": "C:\\Users\\elbor\\Documents\\ICS590_XNLI_Arabic\\models\\xlmr_parallel_english_control_seed13\\checkpoint-4000",
+  "best_english_validation_accuracy": 0.8369477911646587
+}

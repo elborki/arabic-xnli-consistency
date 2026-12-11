@@ -1,0 +1,14 @@
+{
+  "baseline_same_seed": {
+    "arm_minus_reference_accuracy": 0.021756487025948124,
+    "arm_minus_reference_macro_f1": 0.02274859906839677
+  },
+  "parallel_consistency_same_seed": {
+    "arm_minus_reference_accuracy": -0.01037924151696612,
+    "arm_minus_reference_macro_f1": -0.010111413006239633
+  },
+  "english_control_same_seed": {
+    "arm_minus_reference_accuracy": 0.0119760479041916,
+    "arm_minus_reference_macro_f1": 0.012196151946483713
+  }
+}

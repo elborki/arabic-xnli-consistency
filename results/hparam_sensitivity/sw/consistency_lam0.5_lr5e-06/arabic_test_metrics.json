@@ -1,0 +1,19 @@
+{
+  "test_loss": 0.754875898361206,
+  "test_accuracy": 0.675249500998004,
+  "test_macro_f1": 0.6735286575925109,
+  "test_weighted_f1": 0.6735286575925109,
+  "test_runtime": 4.4683,
+  "test_samples_per_second": 1121.222,
+  "test_steps_per_second": 70.272,
+  "method": "matched_arm_qbic_a100_gateoff_lam0.5_lr5e-06",
+  "arm": "qbic",
+  "arm_tag": "qbic_a100_gateoff_lam0.5_lr5e-06",
+  "experiment_seed": 42,
+  "data_selection_seed": 42,
+  "selected_source_indices_sha256": "556b052fd963de261e8919a5af6f00fe9f346abfadb23d9271bce2056182cf27",
+  "peak_gpu_memory_gb": 5.5973968505859375,
+  "best_checkpoint": "C:\\Users\\elbor\\Documents\\ICS590_XNLI_Arabic\\models\\hparam_sensitivity\\sw\\consistency_lam0.5_lr5e-06\\checkpoint-3000",
+  "best_english_validation_accuracy": 0.840562248995984,
+  "smoke_test": false
+}

@@ -1,0 +1,14 @@
+{
+  "test_accuracy": 0.6101796407185629,
+  "test_macro_f1": 0.6101666107886943,
+  "test_weighted_f1": 0.6101666107886943,
+  "method": "family_bilstm_translate_train",
+  "family": "bilstm",
+  "regime": "translate_train",
+  "experiment_seed": 42,
+  "best_epoch": 2,
+  "best_english_validation_accuracy": 0.6485943775100401,
+  "trainable_parameters": 2102787,
+  "runtime_seconds": 432.6,
+  "peak_gpu_memory_gb": 1.3121404647827148
+}

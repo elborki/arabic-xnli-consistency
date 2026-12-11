@@ -1,0 +1,15 @@
+{
+  "dataset": "facebook/xnli",
+  "configuration": "all_languages",
+  "alignment_method": "English and Arabic extracted from the same all_languages record",
+  "label_policy": "single shared source label retained as source_label for English CE; no separate Arabic-configuration labels loaded or compared",
+  "raw_train_examples": 392702,
+  "removed_incomplete_parallel_examples": 2000,
+  "prepared_parallel_examples": 390702,
+  "source_label_distribution": {
+    "entailment": 130318,
+    "neutral": 130121,
+    "contradiction": 130263
+  },
+  "output_path": "data\\processed\\xnli_en_ar_parallel"
+}

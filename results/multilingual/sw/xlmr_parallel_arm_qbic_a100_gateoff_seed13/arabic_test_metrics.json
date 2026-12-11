@@ -1,0 +1,19 @@
+{
+  "test_loss": 0.7498879432678223,
+  "test_accuracy": 0.6822355289421158,
+  "test_macro_f1": 0.6810067474601847,
+  "test_weighted_f1": 0.6810067474601847,
+  "test_runtime": 3.8105,
+  "test_samples_per_second": 1314.778,
+  "test_steps_per_second": 82.403,
+  "method": "matched_arm_qbic_a100_gateoff",
+  "arm": "qbic",
+  "arm_tag": "qbic_a100_gateoff",
+  "experiment_seed": 13,
+  "data_selection_seed": 42,
+  "selected_source_indices_sha256": "556b052fd963de261e8919a5af6f00fe9f346abfadb23d9271bce2056182cf27",
+  "peak_gpu_memory_gb": 5.594598770141602,
+  "best_checkpoint": "C:\\Users\\elbor\\Documents\\ICS590_XNLI_Arabic\\models\\multilingual\\sw\\xlmr_parallel_arm_qbic_a100_gateoff_seed13\\checkpoint-6000",
+  "best_english_validation_accuracy": 0.8385542168674699,
+  "smoke_test": false
+}

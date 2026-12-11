@@ -1,0 +1,40 @@
+{
+  "method": "matched_arm_qbic_a100_gateoff",
+  "arm": {
+    "arm": "qbic",
+    "arm_tag": "qbic_a100_gateoff",
+    "description": "CE(source_label, English) + lambda * T^2 * gate-weighted KL(((1-alpha) onehot + alpha stopgrad(English)) || Arabic)",
+    "consistency_weight_lambda": 1.0,
+    "temperature": 1.0,
+    "alpha": 1.0,
+    "gate": "off",
+    "gate_scores_path": null,
+    "gate_low_percentile": 5.0,
+    "gate_high_percentile": 25.0
+  },
+  "objective": "CE(source_label, English) + lambda * T^2 * gate-weighted KL(((1-alpha) onehot + alpha stopgrad(English)) || Arabic)",
+  "loss_runtime": {
+    "trainer": "ArmTrainer(CrossLingualConsistencyTrainer)",
+    "model_accepts_loss_kwargs": true,
+    "num_items_in_batch_policy": "ignored, matching historical consistency trainer",
+    "accelerate": "1.14.0"
+  },
+  "matched_against": "cross_lingual_consistency_distillation",
+  "seed": 42,
+  "data_selection_seed": 42,
+  "selected_source_indices_sha256": "556b052fd963de261e8919a5af6f00fe9f346abfadb23d9271bce2056182cf27",
+  "samples_per_class": 35232,
+  "max_length": 128,
+  "effective_batch_size": 16,
+  "optimizer_steps": 6606,
+  "learning_rate": 5e-06,
+  "epochs": 1,
+  "model_selection": "English validation accuracy only",
+  "final_evaluation": "Arabic test once after selection",
+  "arabic_gold_labels_loaded": false,
+  "smoke_test": false,
+  "python": "3.11.9",
+  "torch": "2.14.0+cu126",
+  "cuda": "12.6",
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+}

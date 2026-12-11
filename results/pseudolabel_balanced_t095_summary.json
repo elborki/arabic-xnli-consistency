@@ -1,0 +1,22 @@
+{
+  "method": "calibrated confidence threshold plus equal top-k per class",
+  "threshold": 0.95,
+  "seed": 42,
+  "arabic_gold_labels_used": false,
+  "input_samples": 390702,
+  "eligible_samples_before_balancing": 74003,
+  "eligible_class_counts": {
+    "entailment": 15262,
+    "neutral": 22699,
+    "contradiction": 36042
+  },
+  "samples_per_class": 15262,
+  "selected_samples": 45786,
+  "selected_class_counts": {
+    "entailment": 15262,
+    "neutral": 15262,
+    "contradiction": 15262
+  },
+  "mean_confidence": 0.9759425547492877,
+  "minimum_confidence": 0.9500022530555725
+}
